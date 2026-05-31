@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/rss",
+    "category": "tech",
+    "kicker": "Technology",
+    "bot": "orion"
+  },
+  {
+    "name": "BBC World",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "category": "world",
+    "kicker": "World",
+    "bot": "vega"
+  },
+  {
+    "name": "NPR Business",
+    "url": "https://feeds.npr.org/1006/rss.xml",
+    "category": "business",
+    "kicker": "Markets",
+    "bot": "atlas"
+  },
+  {
+    "name": "NASA Breaking News",
+    "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+    "category": "science",
+    "kicker": "Research",
+    "bot": "nova"
+  }
+]

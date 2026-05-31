@@ -1,0 +1,9 @@
+{
+  "name": "wire-auto-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated newsroom prototype with a local backend feed and future API-key-friendly architecture.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
