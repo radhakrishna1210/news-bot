@@ -1,0 +1,7 @@
+# Local environment configuration (may hold secrets later) — never commit
+.env
+.env.local
+
+# Node
+node_modules/
+npm-debug.log*
